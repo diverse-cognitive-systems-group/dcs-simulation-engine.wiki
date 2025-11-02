@@ -2,27 +2,31 @@
 
 This page addresses some frequently asked questions about the simulation engine project. If you have additional questions or need further clarification, please feel free to reach out the [maintainers](mailto:mworkman9@gatech.edu).
 
-## **What evidence do we have to support the claim that these characters are representative of actual neurodivergents?**
+## **What is *Diverse Intelligence* (DI)?**
+The terms diverse cognitive systems, diverse intelligences, and diverse cognitive agents are used interchangeably throughout to refer to the full landscape of intelligent entities—those with capacity to competently navigating a space to achieve a goal. This includes humans with non-normative or shifting sensory, regulatory, perceptual, or action modalities (e.g., individuals with atypical neurophysiology, temporary disabilities, or non-standard communication methods), as well as bioengineered humans, chimeric beings, synthetic intelligences, and other non-human agents that diverge more significantly. The term is meant to be inclusive of all entities that meet the functional criteria of goal pursuit, irrespective of origin or embodiment.
 
--	How do we control for someone just submitting a bunch of guesses? Normalize by number of guesses (i.e. accuracy) 
--	How do we control for situations when the other cognitive agent isn’t obvious (i.e. discovery time taking up goal inference time)? We tell you what the other cognitive system is.
--	How do we handle different languages that the system may be bad ad modeling/simulating?
--	How do we handle cultural differences? We aren’t specifically studying culture and don’t consider it necessary to examine this for goal-inference.
--	How do we handle goals like “maintain homeostasis” which is true for all systems…?
+## **What evidence do we have to support the claim that these characters are representative of actual neurodivergents?**
+The core characters were developed through extensive literature review, expert consultation, interviews with neurodivergent individuals, and iterative testing. For neurodivergent characters, we consulted with experts and interviewed neurodivergent individuals. Furthermore, we validated the characters through Turing-style tests with experts familiar with the specific neurodivergent profiles being modeled. Our research depends on these characters behaviorally representing the cognitive systems they are intended to simulate with high fidelity so we put significant effort into ensuring their quality and validity.
+
+See [Core Characters](https://github.com/fuzzy-tribble/dcs-simulation-engine/wiki/Core-Characters) for more details on character development and validation.
+
+### **How do we handle different languages and cultures?**
+TODO
 
 ## **Why don't you include more characters like from Sci-Fi, Fantasy, or other speculative fiction?**
-Many tv shows and movies they change the abilities of characters but their goals, motivations, etc are all similar enough to be highly relatable....you can modify a character’s abilities in many ways without meaningfully changing their goal-inference capacities or cognitive features. Variations like “an alien with four eyes on the back of its head instead of three” might be fun to imagine, but they don’t produce differences that matter for what the simulation engine is studying. Similarly, some interface-level changes don’t create useful differences for goal inference, which is the fundamental object of study.
+A lot of fictional characters—especially in TV, film, and popular sci-fi/fantasy—feature dramatic differences in abilities or appearance. But despite that, their goals, motivations, and cognitive structures are often still fundamentally human-like, usually grounded in Western cultural norms. You can modify a character’s physiology or abilities in countless ways without meaningfully changing their goal-inference capacities or cognitive architecture. This type of variation doesn't capture the kinds of cognitive diversity that is most informative for our research.
 
-So, the representative set is shaped not by what’s possible, but by what’s informative for the specific phenomena we care about.
-
+The set of core characters isn’t based on every imaginable variation, but on informative variation—i.e., characters that help us study real differences in cognition, goal formation, perception, and interaction across diverse cognitive systems.
 
 ## **How do we handle adversarial inputs/gameplay?**
-We have a checkpoint that assess all IO according to a rubric to ensure it meets basic safety, relevance, and coherence standards. For example, leaving the scene, doing inappropriate things with characters or being violent, off-topics q&a or code execution, using abilities that aren't allowed, doing things with objects that aren’t in the scene, ethical interference (killing the other cognitive system)
+In truth...not well. This is not designed to be a robust production system. Its an experimental research tool so we have some checkpoints in place but assume that users/players are resarch participants that will generally follow instructions.
 
+Its also somewhat counter productive to have strict adversarial input handling because our own concepts of "adversatial" and appropriate behavior impose anthropocentric and/or cultural norms that may exclude interesting behaviors. Instead our checkpoints focus on making sure the actions are in-character.
 
 ## **Why Scenario-Based Role Play for Simulation?**
 
-We opted for a scenario-based, role-play simulation engine because it offers the most expressive, flexible, and scalable way to evaluate and develop intelligent agents. Here’s the reasoning:
+We opted for a scenario-based, role-play simulation engine because it offers the most expressive, flexible, and scalable way to evaluate and develop intelligent agents. Specifically, 
+
 1.	Beyond Static Q&A
 Static tests like SAT-style or intelligence test questions measure performance on fixed problems. While useful, they don’t capture the dynamic, open-ended reasoning and decision-making needed for agents to handle real-world tasks or multi-turn interactions.
 
@@ -39,7 +43,6 @@ Scenarios and role play replicate the interactive, adaptive nature of real-world
 Many multi-agent frameworks today focus on physics-based simulations. However, multi-agent role-play scenarios have emerged as a powerful way to study collaboration, negotiation, and reasoning—key ingredients for advanced AI systems.
 
 ## **Why We Don’t Use Task-Specific Evaluations like GrabThatX**
-
 Many AI evaluation tools focus on task completion—e.g., GrabThatX, where performance is judged by how well an agent executes a predefined action. We chose not to use this approach for several reasons:
 
 1.	Task Completion ≠ Goal Understanding
@@ -58,18 +61,9 @@ We use rubric-based evaluation to measure whether an agent correctly infers anot
 Many assistant bots bake in normative assumptions about “typical” cognitive agents and tasks. We step back from that—we want a system that can model and evaluate a wide variety of cognitive styles before assuming what “success” looks like in execution.
 
 ## **Why Use a Narrative/Text-Based Simulation Environment Instead of Physics Engines, Real-Time Simulations or Other Existing Simulation Engines?**
+The most relevant phenomena for our research aren’t the ones rooted in physical space—they’re the ones that occur in thoughtspace. What matters for us is not necessarily an agent moves through a simulated environment, but how it represents the world, what concepts it forms, what it imagines, and how it reasons about possibilities. That’s the level at which behavior, intention, communication, and coordination emerge and are negotiated.
 
-Another reason I like to use language + imagination space as a simulation interface and environment is because when exploring the minds of various cognitive agents, the most interesting things happen in the mind. I don't want to know about how they interpret some physical reality or r....I want to know what they think about, what they have the capacity to imagine, how far their internal constructions can take them....THe boundlessness of imagination space with the flexibility and expressivity of a linguistic interface is the most ideal environment and interface for exploring the nature of diverse minds, understanding them, what they care about, how they think about things, what predictions they imagine are more useful to my research than whatever happens in their objective physical reality. Finally, a reason I cal less rigorously defind is that I believe that as cognition diverges (that is--as we explore and build try diverse minds), our percepion of a single "reality" will diverge and out interaction protocols/environments/etc. will be more dependent on finding overlap in these divergent perceptual realities than on a single ground truth....(TODO - address what about science, measureble objective reality, etc)
-
-The other reason that I can probably defend with less rigor, less intellectual rigor, is that I believe that as diversity and cognitive styles, cognitive diversity expands in breadth and in quantity and instantiations, I believe that a ground truth will be less of an interface emphasis. So, for example, what will matter, what will tend to matter more is in communicating a goal or accomplishing a goal together. It's less about objective reality and more about, can my concept map onto your concept map? If you have a concept for something, I can assume it's meaningful to you. How you string these concepts together form your capacity for understanding a complex goal, for example, a complex future scenario. And so, from the perspective of interfacing with diverse cognitive agents, I don't think ground truth or ground truth realities is as important as we might be, as many people might be thinking. I think it's more about mapping perceptual realities onto each other in ways that are meaningful to the agents in the cognitive coupling.
-
-Our decision to build a scenario-based simulation engine operating in linguistic space rests on two main factors:
-	1.	the broad representational capacity of language, and
-	2.	the efficiency and scalability it offers for large-scale experimentation.
-
-Our goal is to reason about how to interact with and develop communication protocols for a vast diversity of cognitive agents—from systems with unfamiliar sensory modalities to agents operating under entirely different physical or conceptual constraints. The most natural medium for this is linguistic space. It acts as a kind of imagination space, where we can model how different minds might perceive, reason, and communicate—even across alien or non-physical environments.
-
-As long as checkpoints ensure actions follow the correct input–output protocols, linguistic simulation can faithfully represent these varied realities without the heavy compute costs or narrow constraints of physics-based simulations. It is the only medium flexible enough to model diverse cognitive systems while remaining computationally lightweight and conceptually unbounded.
+Language-based simulation gives us direct access to that internal space of cognition. It’s simply the most practical interface for observing and interacting with agents at the level that matters for our work: their concepts, predictions, values, and internal models—not the physics of their surroundings.
 
 1. Efficiency and Scalability
 Physical simulations—whether in real hardware or physics engines—carry high computational and integration costs. They are only as powerful as the engine’s fidelity and quickly become bottlenecks for broad experimentation.
@@ -86,24 +80,15 @@ This makes it uniquely suited to representing the diversity of realities we want
 
 
 3. Future-Proof Core Reasoning
-Because it is modular, low-cost, and unbounded in scope, a linguistic reasoning core can scale with future interfaces—visual, robotic, or multimodal—while remaining the central hub for reasoning and abstraction.
-
-3. Future-Proof Core Reasoning
 The combination of low computational cost, unbounded expressivity, and modular integrability makes a linguistic core reasoning system exceptionally versatile. Even as we add other interfaces—visual, robotic, or multimodal—a text-based reasoning core remains valuable because any system can feed into it at the right level of abstraction.
 
-
-4. Alignment with State-of-the-Art Models
-Finally, today’s language models are among the most advanced and widely used AI systems. Building simulations in linguistic space leverages their natural strengths and ensures compatibility with the most powerful reasoning architectures available right now.
-
-
-This approach gives us high fidelity in reasoning, scalability for experimentation, and maximal creative flexibility, all while staying grounded in a medium that future systems can readily integrate with.
 
 4. Alignment with State-of-the-Art AI
 Finally, linguistic models are being widely adopted and arguably most powerful as AI systems. Simulating reasoning in linguistic space naturally aligns with these systems, ensuring compatibility with the strongest AI technologies available today.
 
 This approach provides computational efficiency, expressive breadth, and a unified reasoning core—all tailored to exploring the limits and diversity of cognitive systems.
 
-## **Address the coase-graining Critique**
+## **Address the coase-graining critique**
 The coarse-graining critique points out that when you simulate in linguistic space, you assume that information from other modalities (e.g., vision, audio, sensory inputs) is being compressed or coarse-grained into language without losing critical detail. Critics argue this might ignore nuances not easily captured in words—tone, texture, or fine-grained perceptual data.
 
 Our response is:
@@ -121,18 +106,11 @@ In complex research problems, isolating variables can be valuable. Here, we focu
 This is not unique to language. Any time information is transferred across representational systems, you face trade-offs between expressivity, compression, and interpretability. Our engine simply works on the assumption that linguistic representations are “good enough” for studying reasoning performance.
 
 
-## **Is the participant doing intention determination? Or goal inference?**
+## **Why only unidirectional learning/evaluation?**
 
-In our project, we use "goal space" terminology primarily for clarity and consistency. While some frameworks distinguish between intent and goal we don’t make that distinction in our evaluation system.
+We deliberately designed game-play to go one way in the current version of the simulation engine, even though real-world cognitive interactions are bi-directional. 
 
-For us, whether you call it goal inference or intention determination, the task is the same:
-	•	Can the system understand what the other agent cares about? What their goals are? What they are intending to do?
-
-Using the term goal space simplifies evaluation, and keeps the evaluation rubric focused on accuracy of inference, not on fine-grained semantic differences.
-
-## **Why Goal Inference is One-Way (for Now)**
-
-We deliberately designed goal inference to go one way in the current version of the simulation engine, even though real-world cognitive interactions are bi-directional. Here’s why:
+The reasoning is:
 1.	Practicality for Evaluation
 This system is primarily an evaluation framework for agents engaging in self-play and self-learning. Measuring one-way goal inference lets us focus on the core reasoning ability—can one agent accurately infer what another agent cares about?—without adding complexity that doesn’t yet change the evaluation metric.
 
@@ -145,9 +123,8 @@ Adding bi-directional inference or multiple agents significantly increases compu
 4.	Keeping It Simple, for Now
 By isolating unidirectional goal inference, we can develop robust benchmarks first. Later, more complex setups—bi-directional or multi-agent—can be built on top without re-engineering the whole system.
 
-## **Why the Simulation Uses Synchronous Response (for Now)**
-
-We use synchronous, turn-taking responses in the current version of the simulation engine even though real-world interactions are often asynchronous and less structured. The reasoning is:
+## **Why the Simulation Uses Synchronous Response**
+We use synchronous, turn-taking responses in the current version of the simulation engine even though real-world interactions are often asynchronous and less structured. This was a hard design decision but our justifications are:
 
 1.	Practical for Recording and Review
 Turn-taking makes it much easier to record, review, and analyze transcripts of conversations. This structure provides clean, separable interaction points, which is especially valuable in early-stage evaluation.
@@ -164,8 +141,7 @@ The simulation engine is designed so that future versions can support asynchrono
 5.	Start Simple, Expand Later
 We fully acknowledge this as a limitation and plan to remove it in future iterations. But for now, simplicity, clarity, and practicality make synchronous response the right choice.
 
-### **What is *Diverse Intelligence* (DI)?**
-The terms diverse cognitive systems, diverse intelligences, and diverse cognitive agents are used interchangeably throughout to refer to the full landscape of intelligent entities—those with capacity to competently navigating a space to achieve a goal. This includes humans with non-normative or shifting sensory, regulatory, perceptual, or action modalities (e.g., individuals with atypical neurophysiology, temporary disabilities, or non-standard communication methods), as well as bioengineered humans, chimeric beings, synthetic intelligences, and other non-human agents that diverge more significantly. The term is meant to be inclusive of all entities that meet the functional criteria of goal pursuit, irrespective of origin or embodiment.
+
 
 ---
 
@@ -204,16 +180,14 @@ To address this, we need systems that:
 
 Societies that solve the interface problem **do not impose sameness**, but reduce interaction friction so that difference becomes a meaningful, sustainable asset—not a barrier.
 
-
----
-
 ### **Why is *goal inference* the metric of choice? What does understanding another cognitive agent’s goal-space matter?**
-**Goal inference** (also known as inverse planning or inverse reinforcement learning) involves deducing what an agent values or seeks based on observing its behavior.  
+Many of our simulations and games revolve around the player inferring a character’s goals—either the specific goal it’s pursuing or the upper bounds of what it’s capable of imagining as a goal. We use this as a proxy for understanding.
 
-This matters because:
-- It enables **Theory of Mind**, interpreting actions as goal-directed, not random.
-- It supports **interpretability** and **cooperation**, allowing agents—human or artificial—to anticipate and align.
-- Philosophically, it reveals *what matters* to an agent—not just *what it does*.
+The reason is simple: goals are a practical, experimentally useful model for predicting behavior. When we say “goals,” “values,” or similar terms, we’re not claiming those are the true inner workings of an agent. These are just modeling tools—ways of compressing behavior into something we can reason about and test against.
+
+If a better model comes along, we’ll use it. But right now, goal-based models are simple, flexible, and tend to generalize across a wide variety of systems—from basic homeostatic processes to single agents to complex collective intelligences. They give us a common language for making predictions about what an agent is likely to do next.
+
+So goal inference isn’t about declaring that goals are the essence of cognition. It’s about utility: goals give us a workable handle on understanding and interacting with diverse cognitive systems.
 
 ---
 
