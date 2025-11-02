@@ -10,6 +10,11 @@ This page addresses some frequently asked questions about the simulation engine 
 -	How do we handle cultural differences? We aren’t specifically studying culture and don’t consider it necessary to examine this for goal-inference.
 -	How do we handle goals like “maintain homeostasis” which is true for all systems…?
 
+## **Why don't you include more characters like from Sci-Fi, Fantasy, or other speculative fiction?**
+Many tv shows and movies they change the abilities of characters but their goals, motivations, etc are all similar enough to be highly relatable....you can modify a character’s abilities in many ways without meaningfully changing their goal-inference capacities or cognitive features. Variations like “an alien with four eyes on the back of its head instead of three” might be fun to imagine, but they don’t produce differences that matter for what the simulation engine is studying. Similarly, some interface-level changes don’t create useful differences for goal inference, which is the fundamental object of study.
+
+So, the representative set is shaped not by what’s possible, but by what’s informative for the specific phenomena we care about.
+
 
 ## **How do we handle adversarial inputs/gameplay?**
 We have a checkpoint that assess all IO according to a rubric to ensure it meets basic safety, relevance, and coherence standards. For example, leaving the scene, doing inappropriate things with characters or being violent, off-topics q&a or code execution, using abilities that aren't allowed, doing things with objects that aren’t in the scene, ethical interference (killing the other cognitive system)
