@@ -1,29 +1,27 @@
-This wiki captures the project’s background, conceptual foundations, methodology and metrics, and other information that goes beyond code-level documentation.
+This wiki details the project’s background, conceptual foundations, methodology and metrics, and other information that goes beyond code-level documentation.
 
-If you are looking for code-specific documentation, please refer to <TODO: link to code docs>.
+If you are looking for code-specific documentation, please refer to the [codebase](https://github.com/fuzzy-tribble/dcs-simulation-engine) and [docs](https://fuzzy-tribble.github.io/dcs-simulation-engine/).
 
 ---
 
-**This project is was initiated to help faciliate meaningful interaction between diverse cognitive systems from humans with various abilities, to aliens and systems with basal inteligeence.** 
+## Project Background
+The simulation engine is a tool designed and developed by the Diverse Cognitive Systems (DCS) group at Georgia Tech under the [Sonification Lab](http://sonify.psych.gatech.edu/) to facilitate training and evaluation of interactions between diverse cognitive systems.
 
-### Diverse Cognitive Systems (DCS)
-In the context of this project we use the term **Diverse Cognitive Systems (DCS)** to refer to this broad range of cognitive agents, including biological, artificial, hybrid, and others. (Note: many others in related fields use terms like *diverse intelligences*. They are synonymous for our purposes.). We operate under the assumption that these diverse cognitive systems can be meaningfully represented and interacted with within the simulation (TODO - cite). 
+Specifically, the DCS group aims to recognize, understand and engineer diverse cognitive systems, including but not limited to *neurodivergent humans, artificial intelligences, hybrid systems, basal and somatic intelligence and other forms that diverge much more from anthropocentric norms.*
 
-More information on the variety and types of diverse cognitive systems that are included as characters in the simulation engine can be found in the [Character Design and Methodology](Character-Design-and-Methodology.md) page.
+## Conceptual Foundations
+In this project, Diverse Cognitive Systems (DCS) refers to any kind of cognitive agent—biological, artificial, hybrid, or otherwise. (Other fields might use terms like diverse intelligences; for our purposes, these are interchangeable.)
 
-### The Challenge of Interfacing Across Diverse Cognitive Systems
-There is no esstablished framework for understanding and evaluating how well different cognitive systems can interact with one another. Moreover, we are engineering cognitive systems without benchmarking or measuring how well they can understand and interact with other cognitive systems that diverge from "norm". We address this by evaluating how well one cognitive system can understand another by guessing what they care about, their goals and intentions.
+Our work depends on an environment that can simulate interactions between these systems with high behavioral representational fidelity. This is necessary both for training new agents and for evaluating or benchmarking existing ones across a range of scenarios. Currently, there is no established framework for understanding or assessing how well cognitive systems engage as goalspace, function and form change. At the same time, people are rapidly engineering new cognitive systems (e.g., AI) without really understanding or measuring how well they can understand or engage outside of anthropocentric norms.
 
-More information about the evaluation methodology can be found in the [Evaluation Methodology](Evaluation-Methodology.md) page.
+The simulation engine is designed specifically to address this gap: it provides a configurable environment populated with [core characters](Core%20Characters.md), each representing a cognitive system with different capacities (e.g. goals, sensory, perceptual, regulatory, and motor/action modalities). These characters can be used to simulate interactions in a variety of scenarios.
+
+Scenarios within the simulation engine are called “games” which provide control the structure/flow of interactions. They can be adapted or reconfigured depending on the research question. We include a set of [core games](Core%20Games.md) that are useful for our studies. For example, if we want to examine how accuracy rate of goal inference between two cognitive systems as their sensory, perceptual, regulatory, and motor/action capacities diverge from anthropocentric norms, we use the Goal Inference game.
 
 ### The Simulation Engine Design Methodology
-This simulation engine simulates interactions between diverse cognitive systems, in linguistic space (ie. imagined scenarios via text-based interactions) and measures how well one understands another by guessing what they care about, their goals and intentions. More information about the simulation design workflow can be found in the [Design Methodology](Design-Methodology.md) page.
+This simulation engine simulates interactions between diverse cognitive systems, in linguistic space (ie. imagined scenarios via text-based interactions). The experimenter designs scenarios or games that allow us to measure understanding, recognition, and more.
+
+Codebase documentation for the simulation engine can be found in the [Codebase Docs](https://fuzzy-tribble.github.io/dcs-simulation-engine/).
 
 ### Terminology and Concepts
 Additional questions and further clarification is provided in the [FAQ](FAQ.md) page.
-
-## Primary Use Cases
-
-- Benchmark and Evaluation how well your model understands the goalspace of other cognitive systems as their abilities diverge from "norm"
-- Contribute to the character database with new characters that represent diverse cognitive systems (eg. are you? someone you know a underrepresented cognitive system?)
-- Explore and understand how well the average human and other are at understanding other cognitive systems as they diverge from "norm"

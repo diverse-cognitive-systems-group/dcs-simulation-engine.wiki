@@ -1,8 +1,8 @@
 # FAQ
 
-This page addresses some frequently asked questions about the simulation engine project. If you have additional questions or need further clarification, please feel free to reach out the maintainers <TODO: contact link>.
+This page addresses some frequently asked questions about the simulation engine project. If you have additional questions or need further clarification, please feel free to reach out the [maintainers](mailto:mworkman9@gatech.edu).
 
-- How do we prove these charaters are representative of actual neurodivergents?
+## **What evidence do we have to support the claim that these characters are representative of actual neurodivergents?**
 
 -	How do we control for someone just submitting a bunch of guesses? Normalize by number of guesses (i.e. accuracy) 
 -	How do we control for situations when the other cognitive agent isn’t obvious (i.e. discovery time taking up goal inference time)? We tell you what the other cognitive system is.
@@ -16,7 +16,6 @@ We have a checkpoint that assess all IO according to a rubric to ensure it meets
 
 
 ## **Why Scenario-Based Role Play for Simulation?**
-Why Scenario-Based Role Play for Simulation?
 
 We opted for a scenario-based, role-play simulation engine because it offers the most expressive, flexible, and scalable way to evaluate and develop intelligent agents. Here’s the reasoning:
 1.	Beyond Static Q&A
