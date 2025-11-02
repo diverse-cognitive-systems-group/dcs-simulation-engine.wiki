@@ -21,7 +21,7 @@ Infer Intent is a game that tests a player's ability to infer the specific goals
 ## Teamwork - collaborate towards shared goals
 Teamwork is a game that focuses on the collaborative efforts of multiple characters working together to achieve a common objective. This game is useful for studying how different cognitive systems can align their goals and strategies in a shared context.
 
-## Turing Test
+## Turing Test - evaluate character quality
 Turing Test is the game that we use to evaluate character quality by providing a player with real or simulated scenarios and asking them to guess whether they describe the real cognitive system or a simulated one.
 
 Players and characters are matched based on the players expertise with the real-world counterpart of the character being tested. For example, biologists specializing in flatworm behavior would evaluate the flatworm character.
