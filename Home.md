@@ -18,10 +18,10 @@ The simulation engine is designed specifically to address this gap: it provides 
 
 Scenarios within the simulation engine are called “games” which provide control the structure/flow of interactions. They can be adapted or reconfigured depending on the research question. We include a set of [core games](https://github.com/fuzzy-tribble/dcs-simulation-engine/wiki/Core-Games) that are useful for our studies. For example, if we want to examine how accuracy rate of goal inference between two cognitive systems as their sensory, perceptual, regulatory, and motor/action capacities diverge from anthropocentric norms, we use the Goal Inference game.
 
-### The Simulation Engine Design Methodology
+## The Simulation Engine Design Methodology
 This simulation engine simulates interactions between diverse cognitive systems, in linguistic space (ie. imagined scenarios via text-based interactions). The experimenter designs scenarios or games that allow us to measure understanding, recognition, and more.
 
 Codebase documentation for the simulation engine can be found in the [Codebase Docs](https://fuzzy-tribble.github.io/dcs-simulation-engine/).
 
-### Terminology and Concepts
+## Terminology and Concepts
 Additional questions and further clarification is provided in the [FAQ](https://github.com/fuzzy-tribble/dcs-simulation-engine/wiki/FAQ) page.

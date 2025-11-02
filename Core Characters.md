@@ -1,4 +1,4 @@
-The purpose of this document is to detail all information that went into forming the database of characters for the simulation engine.
+The purpose of this page is to detail all information that went into forming the database of characters for the simulation engine.
 
 ## Overview
 The core characters are a curated database of diverse cognitive systems used by the simulation engine in various games. Each character is selected for its ability to behaviorally represent a distinct type of cognitive system—differing in goals, form, function, or other meaningful dimensions. Core characters have been tested to ensure the simulation engine can accurately model their behavior within scenarios.
